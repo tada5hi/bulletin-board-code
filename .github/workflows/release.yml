@@ -93,6 +93,6 @@ jobs:
               run: npm run test:coverage
 
             - name: Publish
-              uses: tada5hi/monoship@v2.2.1
+              uses: tada5hi/monoship@v2.4.0
               with:
                   token: ${{ secrets.NPM_TOKEN }}
