@@ -58,13 +58,13 @@
         "cross-env": "^10.1.0",
         "eslint": "^10.17.0",
         "husky": "^9.1.7",
-        "rimraf": "^6.1.6",
+        "rimraf": "^6.1.7",
         "tsdown": "^0.23.13",
         "typescript": "^5.9.3",
-        "typescript-eslint": "^8.77.0",
+        "typescript-eslint": "^8.79.0",
         "vitest": "^5.1.0"
     },
     "dependencies": {
-        "node-html-parser": "^9.0.23"
+        "node-html-parser": "^9.0.25"
     }
 }
