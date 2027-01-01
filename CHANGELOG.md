@@ -6,6 +6,21 @@
 * attr regex in attr tokenization ([48823ad](https://github.com/tada5hi/bulletin-board-code/commit/48823ad2da1194494689dae631c405f66102d666))
 * **deps:** bump node-html-parser in the majorprod group ([#467](https://github.com/tada5hi/bulletin-board-code/issues/467)) ([6fa3f62](https://github.com/tada5hi/bulletin-board-code/commit/6fa3f62e8f4560da65366ba0388848cb151a2450))
 
+## [2.0.1](https://github.com/tada5hi/bulletin-board-code/compare/v2.0.0...v2.0.1) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3 ([#547](https://github.com/tada5hi/bulletin-board-code/issues/547)) ([d6ef1c1](https://github.com/tada5hi/bulletin-board-code/commit/d6ef1c1cc4d5ed93ff1af647f117a06ff542aae4))
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.11 ([#537](https://github.com/tada5hi/bulletin-board-code/issues/537)) ([62324f6](https://github.com/tada5hi/bulletin-board-code/commit/62324f671e38a64440e5a40cbc45fd5ced638d24))
+* **deps:** bump codecov/codecov-action from 5.5.2 to 7.2.0 ([#544](https://github.com/tada5hi/bulletin-board-code/issues/544)) ([b6af533](https://github.com/tada5hi/bulletin-board-code/commit/b6af533c869c7f82b66c9ea889fd514888ac18b1))
+* **deps:** bump the minorandpatch group across 1 directory with 2 updates ([#543](https://github.com/tada5hi/bulletin-board-code/issues/543)) ([848e6c9](https://github.com/tada5hi/bulletin-board-code/commit/848e6c975cc4761690f9cdef935654cdf177a0cb))
+* **deps:** bump the minorandpatch group across 1 directory with 3 updates ([#535](https://github.com/tada5hi/bulletin-board-code/issues/535)) ([1e7ad01](https://github.com/tada5hi/bulletin-board-code/commit/1e7ad0110a928b9d2a8fd6ecfc7c61447871f45a))
+* **deps:** bump the minorandpatch group across 1 directory with 3 updates ([#539](https://github.com/tada5hi/bulletin-board-code/issues/539)) ([c739bfc](https://github.com/tada5hi/bulletin-board-code/commit/c739bfc9e4b925ca014a7d0cb507534e70cc080f))
+* **deps:** bump the minorandpatch group across 1 directory with 3 updates ([#549](https://github.com/tada5hi/bulletin-board-code/issues/549)) ([f048e62](https://github.com/tada5hi/bulletin-board-code/commit/f048e62c00118c3dcd5a00af3fc14bbc0b4f1b7d))
+* **deps:** bump the minorandpatch group across 1 directory with 4 updates ([#541](https://github.com/tada5hi/bulletin-board-code/issues/541)) ([60327ce](https://github.com/tada5hi/bulletin-board-code/commit/60327ce7937206a52d006787c712d0805bdd688b))
+* **deps:** bump the minorandpatch group across 1 directory with 5 updates ([#546](https://github.com/tada5hi/bulletin-board-code/issues/546)) ([804457a](https://github.com/tada5hi/bulletin-board-code/commit/804457a67fa008c452302d49380d7111d84dd046))
+
 ## [2.0.0](https://github.com/tada5hi/bulletin-board-code/compare/v1.0.3...v2.0.0) (2026-11-12)
 
 
